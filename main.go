@@ -11,7 +11,6 @@ func sum(number1, number2 int) int {
 func divide(dividend, divisor int) (int, int) {
 	result := dividend / divisor
 	left := dividend - result*divisor
-	fmt.Println("called function")
 	return result, left
 }
 func callFuncDivide(f func(n1 int, n2 int) (int, int)) (int, int) {
@@ -83,6 +82,7 @@ func main() {
 	mySlice = append(mySlice, "John")
 	mySlice = append(mySlice, "sausage")
 	mySlice = append(mySlice, "Mark")
+	mySlice = append(mySlice, "sausage")
 	mySlice = append(mySlice, "shop")
 	mySlice = append(mySlice, "sausage")
 	fmt.Println(mySlice)
